@@ -1,0 +1,31 @@
+CorrelationId: a2e90aae-739c-49e7-abaa-1000b44ccce0
+UTC DateTime: 05/04/2026 07:14:15
+
+The following files/folders have not been downloaded
+0. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/__pycache__/array_constructors.cpython-314.pyc
+1. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/__pycache__/arrayterator.cpython-314.pyc
+2. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/ndarray_shape_manipulation.py
+3. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/random.py
+4. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/simple.py
+5. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/pass/warnings_and_errors.py
+6. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/reveal
+7. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/__init__.pyi
+8. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/__init__.pxd
+9. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/_array_api_info.pyi
+10. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/_distributor_init.pyi
+11. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/_globals.pyi
+12. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/dtypes.py
+13. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/matlib.py
+14. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/version.pyi
+15. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy.libs
+16. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/numpy-2.4.4.dist-info
+17. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/pandas
+18. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/pandas.libs
+19. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/pandas-3.0.2.dist-info
+20. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/pip
+21. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/pip-25.3.dist-info
+22. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/python_dateutil-2.9.0.post0.dist-info
+23. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/six-1.17.0.dist-info
+24. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/tzdata
+25. Almario_Lab6_NumpyPandas/venv/Lib/site-packages/tzdata-2026.2.dist-info
+26. Almario_Lab6_NumpyPandas/venv/Scripts
